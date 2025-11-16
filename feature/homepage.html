@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<!-- index.html -->
+ 
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Elegance - Modern Fashion</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <script src="https://kit.fontawesome.com/e13369e520.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#B76E79",
+            "background-light": "#F9F9F9",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      font-size: 20px;
+    }
+    .header-logo img {
+      max-width: 40px;
+      max-height: 40px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-[#222222] dark:text-gray-200"
+>
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root">
+    <div class="layout-container flex h-full grow flex-col">
+      <header
+        class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm"
+      >
+        <div
+          class="mx-auto flex max-w-7xl items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/80 dark:border-gray-700/80 px-4 sm:px-6 lg:px-8 py-3"
+        >
+          <div class="flex items-center gap-8">
+            <div
+              class="flex items-center gap-3 text-[#222222] dark:text-white"
+            >
+              <div class="header-logo size-6 text-primary">
+                <img src="https://upload.wikimedia.org/wikipedia/vi/a/a5/Mixigaming-Logo.jpg" alt="">
+              </div>
+              <a href="#"
+                class="text-[#222222] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] cursor-pointer"
+              >
+                MIXER
+              </a>
+            </div>
+            <div class="hidden lg:flex items-center gap-9">
+              <a
+                class="text-[#222222] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                href="#NewIn"
+                >New In</a
+              >
+              <a
+                class="text-[#222222] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                href="#Women"
+                >Women</a
+              >
+              <a
+                class="text-[#222222] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                href="#Men"
+                >Men</a
+              >
+              <a
+                class="text-[#222222] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                href="#Sale"
+                >Sale</a
+              >
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end gap-2 sm:gap-4 items-center">
+            <label
+              class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64"
+            >
+              <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                <div
+                  class="text-gray-500 dark:text-gray-400 flex border-none bg-gray-200/60 dark:bg-gray-800/60 items-center justify-center pl-3 rounded-l-lg border-r-0"
+                >
+                  <span class="material-symbols-outlined">search</span>
+                </div>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#222222] dark:text-gray-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-gray-200/60 dark:bg-gray-800/60 h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                  placeholder="Search"
+                  value=""
+                />
+              </div>
+            </label>
+            <a href="#personal-account"
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 bg-gray-200/60 dark:bg-gray-800/60 text-[#222222] dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30"
+            >
+              <span class="material-symbols-outlined">person</span>
+            </a>
+            <a href="#favourite-products"
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 bg-gray-200/60 dark:bg-gray-800/60 text-[#222222] dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30"
+            >
+              <span class="material-symbols-outlined">favorite</span> 
+            </a>
+            <a href="#shopping-cart"
+              class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full size-10 bg-gray-200/60 dark:bg-gray-800/60 text-[#222222] dark:text-gray-200 hover:bg-primary/20 dark:hover:bg-primary/30"
+            >
+              <span class="material-symbols-outlined">shopping_bag</span> 
+            </a>
+          </div>
+        </div>
+      </header>
+      <main class="flex-1">
+        <div class="px-4 sm:px-6 lg:px-8 py-10 flex flex-1 justify-center">
+          <div
+            class="layout-content-container flex flex-col max-w-7xl flex-1 gap-12"
+          >
+            <div class="w-full">
+              <div
+                class="flex min-h-[520px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-center p-4 text-center"
+                data-alt="A model wearing an elegant trench coat from the new fall collection, standing in a minimalist, warm-toned studio."
+                style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://down-bs-vn.img.susercontent.com/4245466651b3b151516679ae6cdb46c0.webp");'
+              >
+                <div class="flex flex-col gap-4">
+                  <h1
+                    class="text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-6xl"
+                  >
+                    The Fall Collection Is Here
+                  </h1>
+                  <h2
+                    class="text-white text-base font-normal leading-normal sm:text-lg max-w-2xl mx-auto"
+                  >
+                    Discover timeless pieces designed for the modern wardrobe.
+                    Elegance and comfort, redefined.
+                  </h2>
+                </div>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors"
+                >
+                  <a href="#NewIn" class="truncate">Shop Now</a>
+                </button>
+              </div>
+            </div>
+            <div>
+              <h2
+                  class="text-[#222222] dark:text-white text-2xl sm:text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5 text-center"
+              >
+                  Featured New Arrivals
+              </h2>
+              
+              <div class="px-4 sm:px-6 lg:px-8">
+                  <div class="grid grid-cols-2 md:grid-cols-4 items-stretch py-4 gap-4">
+                      
+                      <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                          <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Shirt" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url(&quot;https://cdn.hstatic.net/products/200000881795/img_6244_f9e3f4027f66420e9324d02da7426604_1024x1024.jpg&quot;);"></div>
+                          <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                              <div>
+                                  <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                      Mixer Shirt
+                                  </p>
+                                  <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                      $220.00
+                                  </p>
+                              </div>
+                              <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                  <span class="truncate">Add to Cart</span>
+                              </button>
+                          </div>
+                      </div>
+                      
+                      <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                          <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Premium Mixer Shirt" style="background-image: url(&quot;https://cdn.hstatic.net/products/200000881795/img_6148_7e000342d1064663817239df097e963c_1024x1024.jpg&quot;);"></div>
+                          <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                              <div>
+                                  <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                      Premium Mixer Shirt
+                                  </p>
+                                  <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                      $150.00
+                                  </p>
+                              </div>
+                              <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                  <span class="truncate">Add to Cart</span>
+                              </button>
+                          </div>
+                      </div>
+                      
+                      <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                          <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Sweater" style="background-image: url(&quot;https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mgkvzklfqw3t31.webp&quot;);"></div>
+                          <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                              <div>
+                                  <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                      Mixer Sweater
+                                  </p>
+                                  <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                      $180.00
+                                  </p>
+                              </div>
+                              <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                  <span class="truncate">Add to Cart</span>
+                              </button>
+                          </div>
+                      </div>
+                      
+                      <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                          <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Bomber" style="background-image: url(&quot;https://scontent.cdninstagram.com/v/t39.30808-6/482082559_628880779898845_7095192503266816727_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ig_cache_key=MzQ5MTEyMzYzNTA0NDcxNzAzNQ%3D%3D.3-ccb1-7&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwODB4MTM1MC5zZHIuQzMifQ%3D%3D&amp;_nc_ohc=4qXMzxuEg4wQ7kNvwG7ceKx&amp;_nc_oc=AdnF4xdpCH3VT8Er11uFer-sPV9mFPxkho689cGDtKvBKmdpYzBtojGictWKKXzkCWM&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent.cdninstagram.com&amp;_nc_gid=0gHmSxoO3FsGc2EwRgV3cA&amp;oh=00_AfjpDFOFj0ugVvJ3TdgSbTacIj8kyTElov84wrrQ31wtDQ&amp;oe=692019A0&quot;);"></div>
+                          <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                              <div>
+                                  <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                      Mixer Bomber
+                                  </p>
+                                  <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                      $195.00
+                                  </p>
+                              </div>
+                              <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                  <span class="truncate">Add to Cart</span>
+                              </button>
+                          </div>
+                      </div>
+
+                  </div>
+              </div>
+          <div>
+            <div>
+              <h2
+                class="text-[#222222] dark:text-white text-2xl sm:text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5 text-center"
+              >
+                Shop By Category
+              </h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-4">
+                <a class="group relative overflow-hidden rounded-xl" href="#">
+                  <div
+                    class="bg-cover bg-center flex flex-col gap-3 justify-end p-6 aspect-[3/4] transition-transform duration-300 group-hover:scale-105"
+                    data-alt="A woman in a stylish flowing dress in a field."
+                    style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mf0javjh2fimf2.webp");'
+                  >
+                    <p class="text-white text-xl font-bold leading-tight">
+                      Dresses
+                    </p>
+                  </div>
+                </a>
+                <a class="group relative overflow-hidden rounded-xl" href="#">
+                  <div
+                    class="bg-cover bg-center flex flex-col gap-3 justify-end p-6 aspect-[3/4] transition-transform duration-300 group-hover:scale-105"
+                    data-alt="A person wearing a fashionable winter coat on a city street."
+                    style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://scontent.cdninstagram.com/v/t39.30808-6/482000804_628880776565512_8226875193744178816_n.jpg?stp=c0.1.962.1202a_cp6_dst-jpg_e35_tt6&_nc_cat=109&ig_cache_key=MzQ5MTEyMzYzNTY5MDYzNzg0MQ%3D%3D.3-ccb1-7&ccb=1-7&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjk2MngxMjA0LnNkci5DMyJ9&_nc_ohc=-ceLPn2JA6QQ7kNvwF_F1fv&_nc_oc=Adm1hdWMUHAXKEB1cRGBner96gMjm4kzu14EjdS3NEhKdXo1tKizZciRdW3LMWX88q0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=0gHmSxoO3FsGc2EwRgV3cA&oh=00_Afi97FermWaDBHLgj59Xwww3OLjseGVtdxTudDkRzAhMsw&oe=69201A49");'
+                  >
+                    <p class="text-white text-xl font-bold leading-tight">
+                      Outerwear
+                    </p>
+                  </div>
+                </a>
+                <a class="group relative overflow-hidden rounded-xl" href="#">
+                  <div
+                    class="bg-cover bg-center flex flex-col gap-3 justify-end p-6 aspect-[3/4] transition-transform duration-300 group-hover:scale-105"
+                    data-alt="A collection of elegant accessories including a handbag and sunglasses."
+                    style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url("https://down-vn.img.susercontent.com/file/2d176db3a66d0fbf3410a10fc467b05e.webp");'
+                  >
+                    <p class="text-white text-xl font-bold leading-tight">
+                      Accessories
+                    </p>
+                  </div>
+                </a>
+                <a class="group relative overflow-hidden rounded-xl" href="#">
+                  <div
+                    class="bg-cover bg-center flex flex-col gap-3 justify-end p-6 aspect-[3/4] transition-transform duration-300 group-hover:scale-105"
+                    data-alt="A red sale sign in a clothing store."
+                    style='background-image: linear-gradient(0deg, rgba(183, 110, 121, 0.7) 0%, rgba(183, 110, 121, 0.3) 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDgL1Pd5QBA0JEiCEbNRpkmpPNed-uyahWBEwJ6lUMpVv9Ru8cQrl_Ls0PSL0aNfm5EEp0a8-5iBhupHWRrwukHW6sIZHF1kvIvi5TQlU3MmuV6Oki02jXC-AJciNe75quWEwq4DCqWOirNthsQ_c1Ec3os5nvAc2tYR6C5dFjuzWiIoMJ3yPVftzd-YE8IWjIb4jGqDQB3jp2ZVmp1OsSFoVax3j86OgmN56OMWZr-FhTQm3rFNQXBG6FoBZklgaJHdLtkG56xfPQ");'
+                  >
+                    <p class="text-white text-xl font-bold leading-tight">Sale</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div>
+              <h2
+                class="text-[#222222] dark:text-white text-2xl sm:text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5 text-center"
+              >
+                Most Popular
+              </h2>
+                <div class="px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-2 md:grid-cols-4 items-stretch py-4 gap-4">
+                        
+                        <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                            <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Shirt" style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 40%), url(&quot;https://cdn.hstatic.net/products/200000881795/img_6244_f9e3f4027f66420e9324d02da7426604_1024x1024.jpg&quot;);"></div>
+                            <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                                <div>
+                                    <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                        Mixer Shirt
+                                    </p>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                        $220.00
+                                    </p>
+                                </div>
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                    <span class="truncate">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                            <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Premium Mixer Shirt" style="background-image: url(&quot;https://cdn.hstatic.net/products/200000881795/img_6148_7e000342d1064663817239df097e963c_1024x1024.jpg&quot;);"></div>
+                            <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                                <div>
+                                    <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                        Premium Mixer Shirt
+                                    </p>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                        $150.00
+                                    </p>
+                                </div>
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                    <span class="truncate">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                            <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Sweater" style="background-image: url(&quot;https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mgkvzklfqw3t31.webp&quot;);"></div>
+                            <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                                <div>
+                                    <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                        Mixer Sweater
+                                    </p>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                        $180.00
+                                    </p>
+                                </div>
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                    <span class="truncate">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="group overflow-hidden flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-gray-900/50 shadow-sm transition-shadow hover:shadow-lg">
+                            <div class="cursor-pointer w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-t-xl flex flex-col transition-transform duration-300 group-hover:scale-105" data-alt="Mixer Bomber" style="background-image: url(&quot;https://scontent.cdninstagram.com/v/t39.30808-6/482082559_628880779898845_7095192503266816727_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;ig_cache_key=MzQ5MTEyMzYzNTA0NDcxNzAzNQ%3D%3D.3-ccb1-7&amp;_nc_sid=58cdad&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwODB4MTM1MC5zZHIuQzMifQ%3D%3D&amp;_nc_ohc=4qXMzxuEg4wQ7kNvwG7ceKx&amp;_nc_oc=AdnF4xdpCH3VT8Er11uFer-sPV9mFPxkho689cGDtKvBKmdpYzBtojGictWKKXzkCWM&amp;_nc_ad=z-m&amp;_nc_cid=0&amp;_nc_zt=23&amp;_nc_ht=scontent.cdninstagram.com&amp;_nc_gid=0gHmSxoO3FsGc2EwRgV3cA&amp;oh=00_AfjpDFOFj0ugVvJ3TdgSbTacIj8kyTElov84wrrQ31wtDQ&amp;oe=692019A0&quot;);"></div>
+                            <div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+                                <div>
+                                    <p class="text-[#222222] dark:text-gray-100 text-base font-medium leading-normal">
+                                        Mixer Bomber
+                                    </p>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal">
+                                        $195.00
+                                    </p>
+                                </div>
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 text-[#222222] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors">
+                                    <span class="truncate">Add to Cart</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="bg-white dark:bg-gray-900/50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="flex flex-col gap-4">
+              <h3 class="text-lg font-bold text-[#222222] dark:text-white">
+                Mixer
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm">
+                Timeless fashion for the modern individual. Quality and style,
+                delivered.
+              </p>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-semibold text-[#222222] dark:text-gray-200">
+                Customer Service
+              </h4>
+              <a
+                class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary"
+                href="#"
+                >Contact Us</a
+              >
+              <a
+                class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary"
+                href="#"
+                >FAQ</a
+              >
+              <a
+                class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary"
+                href="#"
+                >Shipping &amp; Returns</a
+              >
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-semibold text-[#222222] dark:text-gray-200">
+                About Us
+              </h4>
+              <a
+                class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary"
+                href="#"
+                >Our Story</a
+              >
+              <a
+                class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary"
+                href="#"
+                >Careers</a
+              >
+            </div>
+            <div class="flex flex-col gap-4">
+              <h4 class="font-semibold text-[#222222] dark:text-gray-200">
+                Stay Connected
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-400">
+                Join our newsletter for exclusive offers and new arrivals.
+              </p>
+              <form class="flex items-center">
+                <input
+                  class="form-input w-full rounded-l-lg border-gray-300 dark:border-gray-700 dark:bg-gray-800 text-sm focus:ring-primary focus:border-primary"
+                  placeholder="Your email"
+                  type="email"
+                />
+                <button
+                  class="bg-primary text-white px-4 h-[42px] rounded-r-lg hover:bg-opacity-90 text-sm font-bold"
+                  type="submit"
+                >
+                  Sign Up
+                </button>
+              </form>
+            </div>
+          </div>
+          <div
+            class="border-t border-gray-200 dark:border-gray-800 mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500 dark:text-gray-400"
+          >
+            <p>© 2024 MIXER. All rights reserved.</p>
+            <div class="flex gap-4 mt-4 sm:mt-0">
+              <a class="hover:text-primary dark:hover:text-primary" href="#">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a class="hover:text-primary dark:hover:text-primary" href="#">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+              <a class="hover:text-primary dark:hover:text-primary" href="#">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
